@@ -1,0 +1,62 @@
+[
+  {
+    "id": "yahya-al-shami",
+    "image": "team-20260524-072910-7302ad.png",
+    "nameAr": "يحيى الشامي",
+    "nameEn": "Yahya Al-Shami",
+    "expAr": "إدارة مشاريع",
+    "expEn": "Project Management",
+    "eduAr": "بكالوريوس علوم حاسوب, دبلوم إدارة",
+    "eduEn": "BS Computer Science, Business Diploma"
+  },
+  {
+    "id": "mohammed-al-shami",
+    "image": "team-20260524-073010-fcb964.jpg",
+    "nameAr": "محمد الشامي",
+    "nameEn": "Mohammed Al-Shami",
+    "expAr": "مطور مواقع وتطبيقات",
+    "expEn": "Web & App Developer",
+    "eduAr": "علوم حاسوب, ماجستير ذكاء إصطناعي",
+    "eduEn": "Computer Science, MS in AI"
+  },
+  {
+    "id": "abdulilah-rajeh",
+    "image": "team-20260524-073103-8bdbb2.jpg",
+    "nameAr": "عبدالإله راجح",
+    "nameEn": "Abdulilah Rajeh",
+    "expAr": "مهندس برمجيات",
+    "expEn": "Software Engineer",
+    "eduAr": "بكالوريوس علوم حاسوب",
+    "eduEn": "BS Computer Science"
+  },
+  {
+    "id": "feras-al-azizi",
+    "image": "team-20260524-073017-bbf448.jpg",
+    "nameAr": "فراس العزيزي",
+    "nameEn": "Feras Al-Azizi",
+    "expAr": "تطوير وعمليات",
+    "expEn": "DevOps & Infrastructure",
+    "eduAr": "علوم حاسوب, ماجستير معلوماتية حيوية",
+    "eduEn": "Computer Science, MS Bioinformatics"
+  },
+  {
+    "id": "suhail-al-asbahi",
+    "image": "team-20260524-073025-e56a22.jpg",
+    "nameAr": "سهيل الأصبحي",
+    "nameEn": "Suhail Al-Asbahi",
+    "expAr": "مهندس برمجيات",
+    "expEn": "Software Engineer",
+    "eduAr": "بكالوريوس علوم حاسوب",
+    "eduEn": "BS Computer Science"
+  },
+  {
+    "id": "ibrahim-al-haiti",
+    "image": "team-20260524-073058-cd1708.jpg",
+    "nameAr": "ابراهيم الحيطي",
+    "nameEn": "Ibrahim Al-Haiti",
+    "expAr": "علاقات عامة",
+    "expEn": "Public Relations",
+    "eduAr": "بكالوريوس إدارة دولية, ماجستير AI",
+    "eduEn": "Intl Business, MS in AI"
+  }
+]

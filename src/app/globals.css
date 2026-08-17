@@ -1,0 +1,182 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #0284c7; /* Sky 600 */
+  --color-secondary: #2563eb; /* Blue 600 */
+  --color-accent-pink: #8b5cf6; /* Violet 500 */
+  --color-background: #f8fafc; /* Slate 50 */
+  --color-foreground: #0f172a; /* Slate 900 */
+
+  --animate-float: float 6s ease-in-out infinite;
+  --animate-spin-slow: spin 12s linear infinite;
+  --animate-pulse-glow: pulseGlow 2s ease-in-out infinite;
+
+  @keyframes float {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+  }
+
+  @keyframes pulseGlow {
+    0%, 100% { box-shadow: 0 0 15px rgba(2, 132, 199, 0.1); }
+    50% { box-shadow: 0 0 30px rgba(2, 132, 199, 0.3); }
+  }
+
+  @keyframes revealAnim {
+    from {
+      opacity: 0;
+      transform: translateY(40px) scale(0.98);
+    }
+    to {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+    }
+  }
+}
+
+/* Base resets */
+@layer base {
+  body {
+    background-color: #f8fafc;
+    color: #0f172a;
+    overflow-x: hidden;
+    /* Clean Light Grid */
+    background-image: linear-gradient(to right, rgba(2, 132, 199, 0.05) 1px, transparent 1px),
+                      linear-gradient(to bottom, rgba(2, 132, 199, 0.05) 1px, transparent 1px);
+    background-size: 40px 40px;
+  }
+}
+
+/* Epic Reveal */
+.reveal {
+  opacity: 0;
+  animation: revealAnim 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+  animation-delay: var(--reveal-delay, 0s);
+}
+
+/* Light Glass Base */
+.glass-cyber {
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(2, 132, 199, 0.15);
+  box-shadow: 0 10px 40px 0 rgba(2, 132, 199, 0.05);
+}
+
+/* Light Sci-fi Button */
+.btn-cyber {
+  position: relative;
+  overflow: hidden;
+  transition: all 0.3s ease;
+  z-index: 1;
+}
+.btn-cyber::before {
+  content: '';
+  position: absolute;
+  top: 0; left: -100%;
+  width: 100%; height: 100%;
+  background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.6), transparent);
+  transition: all 0.5s ease;
+  z-index: -1;
+}
+.btn-cyber:hover::before {
+  left: 100%;
+}
+
+.faqNeoItem summary::-webkit-details-marker {
+  display: none;
+}
+.faqNeoItem summary::after {
+  content: '+';
+  font-size: 1.5rem;
+  color: var(--color-primary);
+  font-weight: 300;
+}
+.faqNeoItem[open] summary::after {
+  content: '\2212';
+}
+.packageList li::before {
+  content: '\2713';
+  color: var(--color-primary);
+  font-weight: 700;
+}
+
+.hero-aurora {
+  background:
+    radial-gradient(circle at 30% 35%, rgba(2, 132, 199, 0.35), transparent 36%),
+    radial-gradient(circle at 70% 55%, rgba(139, 92, 246, 0.24), transparent 34%),
+    radial-gradient(circle at 50% 70%, rgba(15, 118, 110, 0.18), transparent 34%);
+}
+
+.hero-spin {
+  animation: heroSpin 18s linear infinite;
+}
+
+.hero-spin-reverse {
+  animation: heroSpin 22s linear infinite reverse;
+}
+
+.hero-pulse {
+  animation: heroPulse 4.8s ease-in-out infinite;
+}
+
+.hero-float {
+  animation: heroFloat 5.5s ease-in-out infinite;
+}
+
+.hero-scan {
+  animation: heroScan 3.2s linear infinite;
+}
+
+.hero-cube {
+  animation: heroCube 15s linear infinite;
+}
+
+.hero-cube-reverse {
+  animation: heroCube 18s linear infinite reverse;
+}
+
+.hero-card-active > div {
+  animation: heroCardGlow 2.8s ease-in-out infinite;
+}
+
+@keyframes heroSpin {
+  to { transform: rotate(360deg); }
+}
+
+@keyframes heroPulse {
+  0%, 100% { transform: scale(0.92); opacity: 0.86; }
+  50% { transform: scale(1.08); opacity: 1; }
+}
+
+@keyframes heroFloat {
+  0%, 100% { transform: translateY(-4px); }
+  50% { transform: translateY(7px); }
+}
+
+@keyframes heroScan {
+  from { transform: translateY(-100%); }
+  to { transform: translateY(220%); }
+}
+
+@keyframes heroCube {
+  from { transform: rotateX(0deg) rotateY(0deg); }
+  to { transform: rotateX(360deg) rotateY(180deg); }
+}
+
+@keyframes heroCardGlow {
+  0%, 100% { filter: drop-shadow(0 14px 28px rgba(2, 132, 199, 0.12)); }
+  50% { filter: drop-shadow(0 20px 42px rgba(2, 132, 199, 0.22)); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-spin,
+  .hero-spin-reverse,
+  .hero-pulse,
+  .hero-float,
+  .hero-scan,
+  .hero-cube,
+  .hero-cube-reverse,
+  .hero-card-active > div {
+    animation: none;
+  }
+}

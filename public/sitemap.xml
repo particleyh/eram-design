@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+  xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://eram-design.com/</loc>
+    <xhtml:link rel="alternate" hreflang="ar-YE" href="https://eram-design.com/" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://eram-design.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eram-design.com/" />
+    <lastmod>2026-05-24</lastmod>
+    <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/en/</loc>
+    <xhtml:link rel="alternate" hreflang="ar-YE" href="https://eram-design.com/" />
+    <xhtml:link rel="alternate" hreflang="en-US" href="https://eram-design.com/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://eram-design.com/" />
+    <lastmod>2026-05-24</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/oman-muscat/</loc>
+    <lastmod>2026-05-24</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/articles/افضل-5-شركات-تصميم-مواقع-وبرمجة-تطبيقات-في-اليمن/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/articles/لماذا-إرم-ديزاين-أفضل-شركة-تصميم-مواقع/</loc>
+    <lastmod>2026-05-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/articles/كيف-تبدأ-مشروعك-التقني/</loc>
+    <lastmod>2026-05-10</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/articles/مراجعة-موقع-شات-دردشة/</loc>
+    <lastmod>2026-05-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/articles/مراجعة-تطبيق-شات-دردشة-للاندرويد/</loc>
+    <lastmod>2026-05-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/en/articles/top-5-web-design-app-development-companies-yemen/</loc>
+    <lastmod>2026-04-22</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/en/articles/why-eram-design-is-the-best-web-design-company/</loc>
+    <lastmod>2026-05-01</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/en/articles/chatdardsha-website-review/</loc>
+    <lastmod>2026-05-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://eram-design.com/en/articles/chatdardsha-android-app-review/</loc>
+    <lastmod>2026-05-18</lastmod>
+    <priority>0.6</priority>
+  </url>
+</urlset>
