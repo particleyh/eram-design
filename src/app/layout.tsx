@@ -12,6 +12,7 @@ export default function RootLayout({
   return (
     <html lang="ar" dir="rtl" className={`${inter.variable} ${tajawal.variable}`}>
       <body className="min-h-screen bg-slate-50 text-slate-900 font-sans selection:bg-primary selection:text-white">
+        <script src="/chatdardsha-floating-ad.js" defer />
         {children}
       </body>
     </html>
